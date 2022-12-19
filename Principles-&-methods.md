@@ -6,14 +6,14 @@ Proper control and distribution of the tasks and responsibilities is essential f
 
 In this section you can find information about most common software team organization practices.
 
-## Sustainable software development
+## [Sustainable software development](https://github.com/elixir-no-nels/technology-hub/wiki/Sustainable-software-development)
 
-## Clean code
+## [Clean code](https://github.com/elixir-no-nels/technology-hub/wiki/Clean-code)
 
-## Continuous integration and delivery
+## [Continuous integration and delivery](https://github.com/elixir-no-nels/technology-hub/wiki/Continuous-integration-and-delivery)
 
-## Operations and security
+## [Operations and security](https://github.com/elixir-no-nels/technology-hub/wiki/Operations-and-security)
 
-## FAIR data and software practices
+## [FAIR data and software practices](https://github.com/elixir-no-nels/technology-hub/wiki/FAIR-data-and-software-practices)
 
-## 4OSS
+## [4OSS](https://github.com/elixir-no-nels/technology-hub/wiki/4OSS)
