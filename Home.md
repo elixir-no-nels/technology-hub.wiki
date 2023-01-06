@@ -11,7 +11,7 @@ Welcome to the technology-hub wiki!
  - [FAIR data and software practices](https://github.com/elixir-no-nels/technology-hub/wiki/FAIR-data-and-software-practices)
  - [4OSS](https://github.com/elixir-no-nels/technology-hub/wiki/4OSS)
 
-## Hands on Technologies
+## [Hands on Technologies](https://github.com/elixir-no-nels/technology-hub/wiki/Hands-on-Technologies)
  - Version control in development
  - Web applications and frameworks
  - ROI and RESTful API implementations
