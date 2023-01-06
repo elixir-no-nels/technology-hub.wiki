@@ -15,4 +15,4 @@ When it comes to the ways of organising the development process and teamwork the
 * [Waterfall](https://en.wikipedia.org/wiki/Waterfall_model)
 * [Kanban](https://www.atlassian.com/agile/kanban)
 
-Use of specialised tools for scheduling and task distribution such as [Microsoft Planner](https://g.co/kgs/MmUwj8), [GanttProject](https://www.ganttproject.biz) etc, as well as tools for writing and editing documents such as Google Docs could greatly improve the process of team organisation and project management.
+Use of specialised tools for scheduling and task distribution such as [Microsoft Planner](https://g.co/kgs/MmUwj8), [GanttProject](https://www.ganttproject.biz) etc, as well as tools for writing and editing documents such as [Google Docs](https://g.co/kgs/DhsoFD) could greatly improve the process of team organisation and project management.
