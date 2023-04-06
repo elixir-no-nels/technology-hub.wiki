@@ -1,4 +1,6 @@
-
+---
+layout: default
+---
 ## [Modern software team organization](https://github.com/elixir-no-nels/technology-hub/wiki/Modern-software-team-organization)
 One of the core elements of the project development process is the team organization. 
 
