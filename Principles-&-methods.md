@@ -15,5 +15,3 @@ In this section you can find information about most common software team organiz
 ## [Operations and security](https://github.com/elixir-no-nels/technology-hub/wiki/Operations-and-security)
 
 ## [FAIR data and software practices](https://github.com/elixir-no-nels/technology-hub/wiki/FAIR-data-and-software-practices)
-
-## [4OSS](https://github.com/elixir-no-nels/technology-hub/wiki/4OSS)
