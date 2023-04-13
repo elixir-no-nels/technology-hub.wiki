@@ -9,7 +9,6 @@ Welcome to the technology-hub wiki!
     - Tools
  - [Operations and security](https://github.com/elixir-no-nels/technology-hub/wiki/Operations-and-security)
  - [FAIR data and software practices](https://github.com/elixir-no-nels/technology-hub/wiki/FAIR-data-and-software-practices)
- - [4OSS](https://github.com/elixir-no-nels/technology-hub/wiki/4OSS)
 
 ## [Hands on Technologies](https://github.com/elixir-no-nels/technology-hub/wiki/Hands-on-Technologies)
  - [Version control in development](https://github.com/elixir-no-nels/technology-hub/wiki/Version-control-in-development)
